@@ -3,8 +3,8 @@ export default {
   theme: {
     extend: {
       colors: {
-        ink: '#1C1410',
-        walnut: '#3A2E26',
+        ink: '#292019',
+        walnut: '#493B31',
         ivory: '#F7F2EA',
         gold: '#B8895E',
         goldLight: '#D7AE82',

@@ -2,42 +2,32 @@ import React from 'react';
 
 export default function Hero() {
   return (
-    <section className="relative min-h-[90vh] overflow-hidden">
-      <div className="absolute inset-0">
+    <section className="overflow-hidden bg-[#F7F2EA] px-4 pb-12 pt-24 sm:px-6 sm:pb-16 sm:pt-28 lg:px-8">
+      <div className="group relative mx-auto min-h-[680px] max-w-7xl overflow-hidden rounded-[2rem] bg-[#E9DFD1] shadow-[0_24px_70px_rgba(28,20,16,.14)] sm:min-h-[720px] sm:rounded-[2.5rem] lg:min-h-[min(78vh,860px)]">
         <img
           src="/img/sofa-ivory-curved.jpg"
           alt="Ivory bouclé curved sofa with brass side tables"
-          className="w-full h-full object-cover object-center"
+          className="hero-image absolute inset-0 h-full w-full object-cover object-[62%_center] transition duration-700 group-hover:scale-[1.03]"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-ink/90 via-ink/50 to-transparent" />
-      </div>
-
-      <div className="relative z-10 flex min-h-[90vh] items-center">
-        <div className="max-w-4xl px-6 py-24 sm:py-32 lg:px-8">
-          <span className="inline-flex rounded-full border border-goldLight/40 bg-ink/40 px-4 py-2 text-xs uppercase tracking-[0.3em] text-goldLight backdrop-blur-sm">
-            Imported Luxury Furniture · Addis Ababa
+        <div className="absolute inset-0 bg-gradient-to-t from-[#F7F2EA]/20 via-transparent to-[#F7F2EA]/10" />
+        <div className="absolute inset-x-4 bottom-2 rounded-3xl p-6 sm:inset-x-8 sm:bottom-6 sm:max-w-xl sm:p-9 lg:inset-x-12 lg:bottom-8 lg:p-11">
+          <span className="inline-flex items-center gap-3 text-xs font-medium uppercase tracking-[0.28em] text-[#A2774F]">
+            <span className="h-px w-8 bg-[#A2774F]" />
+            Addis Ababa showroom
           </span>
-          <h1 className="mt-8 text-5xl sm:text-6xl lg:text-7xl font-cormorant font-light leading-tight text-ivory">
-            Pieces with a <em className="italic text-goldLight">journey</em>, made for your home.
+          <h1 className="mt-5 text-4xl font-cormorant font-light leading-[0.98] text-ink sm:text-5xl lg:text-6xl">
+            Furniture with <em className="italic text-[#A2774F]">character.</em>
           </h1>
-          <p className="mt-6 max-w-2xl text-base sm:text-lg text-ivory leading-relaxed">
-            Anya Furniture sources hand-finished sofas, dining sets, and statement pieces directly from workshops in China and Turkey — curated for Ethiopian homes that don't compromise on craft.
+          <p className="mt-4 max-w-lg text-sm leading-relaxed text-[#946B45] sm:text-base">
+            Hand-finished sofas, dining sets, and statement pieces from China and Turkey, selected for Ethiopian homes.
           </p>
-
-          <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
-            <a href="#catalog" className="inline-flex w-full items-center justify-center rounded-full bg-gold px-8 py-4 text-sm font-semibold uppercase tracking-[0.12em] text-ink shadow-lg shadow-ink/20 transition hover:-translate-y-0.5 hover:bg-goldLight/95 sm:w-auto">
-              Browse the Catalog
+          <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+            <a href="#catalog" className="inline-flex items-center justify-center rounded-full bg-gold px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.12em] text-ink transition hover:-translate-y-0.5 hover:bg-goldLight sm:text-sm">
+              Explore collection
             </a>
-            <a href="#contact" className="inline-flex w-full items-center justify-center rounded-full border border-sand/50 bg-white/10 px-8 py-4 text-sm font-semibold uppercase tracking-[0.12em] text-sand transition hover:border-goldLight hover:text-goldLight sm:w-auto">
-              Visit Our Showroom
+            <a href="#contact" className="inline-flex items-center justify-center rounded-full border border-ink/20 px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.12em] text-ink transition hover:border-gold hover:bg-gold/10 sm:text-sm">
+              Visit showroom
             </a>
-          </div>
-
-          <div className="mt-12 rounded-3xl border border-line/60 bg-ink/90 p-6 backdrop-blur-md text-ivory shadow-2xl shadow-ink/30 max-w-xl">
-            <strong className="block text-lg font-cormorant text-gold">2 Continents, 1 Showroom</strong>
-            <p className="mt-2 text-sm sm:text-base text-sand/90">
-              Every piece hand-selected from trusted ateliers in China &amp; Turkey, finished for Ethiopian living rooms and dining spaces.
-            </p>
           </div>
         </div>
       </div>

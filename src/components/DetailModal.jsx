@@ -22,7 +22,7 @@ export default function DetailModal({ product, onClose }) {
 
   const handleInquire = () => {
     const text = encodeURIComponent(`Hi Anya Furniture, I am interested in inquiring about the "${product.name}" (Price: ETB ${product.price}, Dimensions: ${product.dims}).`);
-    window.open(`https://wa.me/251911000000?text=${text}`, '_blank', 'noopener,noreferrer');
+    window.open(`https://wa.me/+251910071639?text=${text}`, '_blank', 'noopener,noreferrer');
   };
 
   return (
